@@ -7,7 +7,7 @@
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/Tux-Football-AppImage)](https://github.com/pkgforge-dev/Tux-Football-AppImage/releases/latest)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2c262cb9-2a5d-491c-9250-120557bdc52a" width="128" />
+  <img src="AppDir/tuxfootball.svg" width="128" />
 </p>
 
 | Latest Stable Release | Upstream URL |
